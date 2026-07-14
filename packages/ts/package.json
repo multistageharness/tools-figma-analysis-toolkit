@@ -1,0 +1,39 @@
+{
+  "name": "figma-insight",
+  "version": "0.1.0",
+  "description": "Analyze Figma file JSON: inventory, design-system health, layout & accessibility, and handoff insights.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "bin": {
+    "figma-insight": "dist/cli/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:testing": "tsc -p tsconfig.testing.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "demo": "npm run build && node dist/cli/index.js analyze fixtures/sample-file.json --out ./figma-insight-report --no-fail-exit",
+    "corpus:fetch": "npm run build:testing && node scripts/fetch-corpus.mjs",
+    "corpus:distill": "npm run build:testing && node scripts/distill-corpus.mjs",
+    "corpus:goldens": "npm run build:testing && node scripts/gen-goldens.mjs"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.1.0"
+  }
+}

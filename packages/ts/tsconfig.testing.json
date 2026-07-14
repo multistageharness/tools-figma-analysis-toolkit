@@ -1,0 +1,14 @@
+{
+  // Build for the corpus scripts only. The published build (`tsconfig.json` → `dist/`,
+  // shipped via `files: ["dist"]`) excludes `src/testing/**`; the scripts under
+  // `scripts/` still need those helpers as runnable JS, so they get their own output
+  // tree that is gitignored and never published.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist-testing",
+    "declaration": false,
+    "sourceMap": false
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "dist-testing", "**/*.test.ts"]
+}

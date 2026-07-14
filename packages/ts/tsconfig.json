@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "declaration": true,
+    "sourceMap": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "types": ["node"],
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src"],
+  // `src/testing/**` is the corpus harness: it resolves paths against the repo layout,
+  // which does not exist in a consumer's node_modules. It is built separately by
+  // `tsconfig.testing.json` (→ `dist-testing/`, gitignored) for the corpus scripts.
+  "exclude": ["node_modules", "dist", "dist-testing", "src/testing/**", "**/*.test.ts"]
+}

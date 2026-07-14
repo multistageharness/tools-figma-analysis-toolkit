@@ -1,0 +1,35 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renderJsonReport > is byte-identical across two runs over the same input 1`] = `
+"{
+  "schemaVersion": 1,
+  "meta": {
+    "fileName": "Sample App",
+    "lastModified": "2026-07-01T12:00:00Z",
+    "pageCount": 2,
+    "generatedAt": "2026-07-06T00:00:00.000Z"
+  },
+  "results": [
+    {
+      "analyzerId": "node-census",
+      "summary": "25 nodes across 11 node types",
+      "metrics": {
+        "census.CANVAS": 2,
+        "census.COMPONENT": 2,
+        "census.COMPONENT_SET": 1,
+        "census.DOCUMENT": 1,
+        "census.ELLIPSE": 1,
+        "census.FRAME": 4,
+        "census.GROUP": 1,
+        "census.INSTANCE": 2,
+        "census.RECTANGLE": 1,
+        "census.TEXT": 9,
+        "census.VECTOR": 1,
+        "census.total": 25
+      },
+      "findings": []
+    }
+  ]
+}
+"
+`;

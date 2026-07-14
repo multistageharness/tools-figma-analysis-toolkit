@@ -1,0 +1,25 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renderMarkdownReport > renders H1, summary table, and per-analyzer sections 1`] = `
+"# Figma Insight — Sample App
+
+Generated at 2026-07-06T00:00:00.000Z · 2 page(s)
+
+| Analyzer | Info | Warn | Fail | Summary |
+| --- | ---: | ---: | ---: | --- |
+| demo-analyzer | 1 | 1 | 1 | test summary |
+
+## demo-analyzer
+
+test summary
+
+- **demo.alpha**: 1
+- **demo.count**: 3
+
+| Severity | Node path | Message |
+| --- | --- | --- |
+| warn | Page 1 > Card | something odd |
+| fail | 1:2 | broken |
+| info |  | fyi |
+"
+`;
