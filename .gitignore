@@ -30,5 +30,11 @@ build/
 .env
 .env.local
 
-# Generated reports
 figma-insight-report/
+
+# Generated reports
+/packages/ts/fixtures
+/packages/ts/scripts
+/packages/ts/corpus
+/packages/ts/src/testing
+/packages/ts/package-lock.json
